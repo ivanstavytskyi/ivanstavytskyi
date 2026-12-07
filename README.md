@@ -19,7 +19,7 @@
 ┌──(ivan㉿github)-[~]
 └─$ cat timeline
 
-==> Part-time (Dorm's Security Technician)  : Sep 2026 - present
+==> Part-time (PC Klub TUKE DevSecOps)  : Sep 2026 - present
 ```
 
 ---
