@@ -3,7 +3,6 @@
 └─$ cat about-me
 
 ⁍ Name  : Ivan Stavytskyi
-⁍ Role  : Security Engineer
 ⁍ Focus: DevSecOps
 
 ┌──(ivan㉿github)-[~]
