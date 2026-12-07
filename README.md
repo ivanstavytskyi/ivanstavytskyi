@@ -14,7 +14,7 @@
 ==> CI/CD           : GitLab CI, Jenkins
 ==> Observability   : Grafana, Prometheus, Loki, Tempo, OpenTelemetry
 ==> Databases       : PostgreSQL, MySQL, MariaDB
-==> Languages       : Python, Java, C++, Shell
+==> Languages       : Java, C++, Python, Shell
 
 ┌──(ivan㉿github)-[~]
 └─$ cat timeline
