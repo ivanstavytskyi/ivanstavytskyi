@@ -10,8 +10,8 @@
 
 ==> Cloud & Edge    : AWS, Azure, Cloudflare
 ==> Infrastructure  : Linux, Terraform, Ansible
-==> Containers      : Docker, Kubernetes
-==> CI/CD           : GitLab CI, Jenkins
+==> Containers      : Docker, Kubernetes, Rancher
+==> CI/CD           : GitLab CI, Jenkins, Argo CD
 ==> Observability   : Grafana, Prometheus, Loki, Tempo, OpenTelemetry
 ==> Databases       : PostgreSQL, MySQL, MariaDB
 ==> Languages       : Java, Python, C++, Shell
